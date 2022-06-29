@@ -1,0 +1,1 @@
+[UML(pdf)](https://github.com/rakibMahmud/CardiacRecorder/blob/main/umlDesign.pdf)

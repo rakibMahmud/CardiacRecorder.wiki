@@ -1,1 +1,0 @@
-[UI(pdf)](https://github.com/rakibMahmud/CardiacRecorder/blob/main/UI%20design.pdf)
